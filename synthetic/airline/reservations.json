@@ -1,0 +1,3302 @@
+{
+  "RSV406846": {
+    "reservation_id": "RSV406846",
+    "user_id": "emma_muller_4919",
+    "origin": "LGA",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT296",
+        "date": "2024-06-01",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 114,
+        "payment_method_id": "credit_card_8379837"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV342461": {
+    "reservation_id": "RSV342461",
+    "user_id": "ethan_muller_7924",
+    "origin": "LAX",
+    "destination": "ORD",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT271",
+        "date": "2024-06-03",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ethan",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 189,
+        "payment_method_id": "credit_card_5661907"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV645264": {
+    "reservation_id": "RSV645264",
+    "user_id": "yara_kim_7065",
+    "origin": "LGA",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT946",
+        "date": "2024-06-05",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Yara",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 441,
+        "payment_method_id": "credit_card_4514944"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV143564": {
+    "reservation_id": "RSV143564",
+    "user_id": "noah_li_5506",
+    "origin": "PHL",
+    "destination": "LGA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT589",
+        "date": "2024-06-05",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Li",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 228,
+        "payment_method_id": "credit_card_4744854"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV813326": {
+    "reservation_id": "RSV813326",
+    "user_id": "sophia_kim_8239",
+    "origin": "SFO",
+    "destination": "JFK",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT819",
+        "date": "2024-06-04",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Sophia",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 111,
+        "payment_method_id": "credit_card_1162230"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV567064": {
+    "reservation_id": "RSV567064",
+    "user_id": "lucas_ito_9976",
+    "origin": "JFK",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT283",
+        "date": "2024-06-01",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 246,
+        "payment_method_id": "credit_card_3670226"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV212776": {
+    "reservation_id": "RSV212776",
+    "user_id": "sophia_ito_7906",
+    "origin": "JFK",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT704",
+        "date": "2024-06-03",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Sophia",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 170,
+        "payment_method_id": "credit_card_2374158"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV703193": {
+    "reservation_id": "RSV703193",
+    "user_id": "ava_muller_7291",
+    "origin": "LAX",
+    "destination": "ORD",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT271",
+        "date": "2024-06-03",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 312,
+        "payment_method_id": "credit_card_7705062"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV835219": {
+    "reservation_id": "RSV835219",
+    "user_id": "sophia_anderson_3591",
+    "origin": "SEA",
+    "destination": "JFK",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT463",
+        "date": "2024-06-05",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Sophia",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 346,
+        "payment_method_id": "credit_card_1054447"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV407266": {
+    "reservation_id": "RSV407266",
+    "user_id": "lucas_anderson_1887",
+    "origin": "SEA",
+    "destination": "LAX",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT710",
+        "date": "2024-06-01",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 303,
+        "payment_method_id": "credit_card_2016911"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV054665": {
+    "reservation_id": "RSV054665",
+    "user_id": "ava_garcia_1727",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT455",
+        "date": "2024-06-04",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Garcia",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 426,
+        "payment_method_id": "credit_card_1028374"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV085920": {
+    "reservation_id": "RSV085920",
+    "user_id": "noah_ito_4044",
+    "origin": "LGA",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT296",
+        "date": "2024-06-04",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 337,
+        "payment_method_id": "credit_card_2140194"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV193408": {
+    "reservation_id": "RSV193408",
+    "user_id": "noah_kim_3471",
+    "origin": "JFK",
+    "destination": "ORD",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT852",
+        "date": "2024-06-01",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 169,
+        "payment_method_id": "credit_card_7426265"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV471404": {
+    "reservation_id": "RSV471404",
+    "user_id": "noah_anderson_9565",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-05",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 308,
+        "payment_method_id": "credit_card_5374922"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV498065": {
+    "reservation_id": "RSV498065",
+    "user_id": "ethan_muller_8744",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-02",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ethan",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 430,
+        "payment_method_id": "credit_card_8935169"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV118466": {
+    "reservation_id": "RSV118466",
+    "user_id": "mia_silva_9883",
+    "origin": "LGA",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT946",
+        "date": "2024-06-03",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Mia",
+        "last_name": "Silva",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 405,
+        "payment_method_id": "credit_card_6261415"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV972855": {
+    "reservation_id": "RSV972855",
+    "user_id": "noah_kim_4811",
+    "origin": "SEA",
+    "destination": "LAX",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT710",
+        "date": "2024-06-02",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 219,
+        "payment_method_id": "credit_card_1445199"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV299571": {
+    "reservation_id": "RSV299571",
+    "user_id": "lucas_garcia_8454",
+    "origin": "JFK",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT704",
+        "date": "2024-06-01",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Garcia",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 113,
+        "payment_method_id": "credit_card_8096887"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV502141": {
+    "reservation_id": "RSV502141",
+    "user_id": "emma_kim_5339",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-02",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 132,
+        "payment_method_id": "credit_card_5137722"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV542679": {
+    "reservation_id": "RSV542679",
+    "user_id": "ethan_li_6050",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-05",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ethan",
+        "last_name": "Li",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 437,
+        "payment_method_id": "credit_card_1669324"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV044649": {
+    "reservation_id": "RSV044649",
+    "user_id": "ava_anderson_6378",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT285",
+        "date": "2024-06-01",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 137,
+        "payment_method_id": "credit_card_2164686"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV026539": {
+    "reservation_id": "RSV026539",
+    "user_id": "yara_kim_7065",
+    "origin": "JFK",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT704",
+        "date": "2024-06-02",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Yara",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 371,
+        "payment_method_id": "credit_card_4514944"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV471685": {
+    "reservation_id": "RSV471685",
+    "user_id": "lucas_anderson_1887",
+    "origin": "ORD",
+    "destination": "LGA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT345",
+        "date": "2024-06-05",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 210,
+        "payment_method_id": "credit_card_2016911"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV344046": {
+    "reservation_id": "RSV344046",
+    "user_id": "noah_kim_5333",
+    "origin": "LGA",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT296",
+        "date": "2024-06-04",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 291,
+        "payment_method_id": "credit_card_2795765"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV004731": {
+    "reservation_id": "RSV004731",
+    "user_id": "ava_kim_9348",
+    "origin": "SFO",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT573",
+        "date": "2024-06-01",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 130,
+        "payment_method_id": "credit_card_2525206"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV648949": {
+    "reservation_id": "RSV648949",
+    "user_id": "lucas_muller_7211",
+    "origin": "SEA",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT525",
+        "date": "2024-06-03",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 126,
+        "payment_method_id": "credit_card_6049101"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV151483": {
+    "reservation_id": "RSV151483",
+    "user_id": "lucas_anderson_1887",
+    "origin": "PHL",
+    "destination": "LGA",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT589",
+        "date": "2024-06-03",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 384,
+        "payment_method_id": "credit_card_2016911"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV245766": {
+    "reservation_id": "RSV245766",
+    "user_id": "noah_ito_4044",
+    "origin": "JFK",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT283",
+        "date": "2024-06-05",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 385,
+        "payment_method_id": "credit_card_2140194"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV173308": {
+    "reservation_id": "RSV173308",
+    "user_id": "noah_kim_4811",
+    "origin": "JFK",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT283",
+        "date": "2024-06-01",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 389,
+        "payment_method_id": "credit_card_1445199"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV790534": {
+    "reservation_id": "RSV790534",
+    "user_id": "lucas_ito_9976",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT455",
+        "date": "2024-06-02",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 180,
+        "payment_method_id": "credit_card_3670226"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV581700": {
+    "reservation_id": "RSV581700",
+    "user_id": "noah_ito_4044",
+    "origin": "SEA",
+    "destination": "LAX",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT710",
+        "date": "2024-06-05",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 326,
+        "payment_method_id": "credit_card_2140194"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV427142": {
+    "reservation_id": "RSV427142",
+    "user_id": "lucas_ito_9976",
+    "origin": "SFO",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT573",
+        "date": "2024-06-05",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 447,
+        "payment_method_id": "credit_card_3670226"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV035032": {
+    "reservation_id": "RSV035032",
+    "user_id": "lucas_muller_7211",
+    "origin": "ORD",
+    "destination": "LGA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT345",
+        "date": "2024-06-03",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 170,
+        "payment_method_id": "credit_card_6049101"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV144152": {
+    "reservation_id": "RSV144152",
+    "user_id": "lucas_kim_8564",
+    "origin": "PHL",
+    "destination": "LGA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT589",
+        "date": "2024-06-03",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 386,
+        "payment_method_id": "credit_card_1843636"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV800985": {
+    "reservation_id": "RSV800985",
+    "user_id": "lucas_ito_9976",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT455",
+        "date": "2024-06-04",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 393,
+        "payment_method_id": "credit_card_3670226"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV103868": {
+    "reservation_id": "RSV103868",
+    "user_id": "sophia_anderson_6180",
+    "origin": "JFK",
+    "destination": "ORD",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT852",
+        "date": "2024-06-03",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Sophia",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 285,
+        "payment_method_id": "credit_card_1156287"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV440872": {
+    "reservation_id": "RSV440872",
+    "user_id": "yara_kim_7065",
+    "origin": "SEA",
+    "destination": "LAX",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT730",
+        "date": "2024-06-02",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Yara",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 498,
+        "payment_method_id": "credit_card_4514944"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV517396": {
+    "reservation_id": "RSV517396",
+    "user_id": "noah_anderson_7252",
+    "origin": "ORD",
+    "destination": "LGA",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT345",
+        "date": "2024-06-01",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 175,
+        "payment_method_id": "credit_card_9877065"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV167617": {
+    "reservation_id": "RSV167617",
+    "user_id": "emma_li_5061",
+    "origin": "SEA",
+    "destination": "JFK",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT463",
+        "date": "2024-06-03",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Li",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 352,
+        "payment_method_id": "credit_card_2074176"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV686939": {
+    "reservation_id": "RSV686939",
+    "user_id": "sophia_kim_8239",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT557",
+        "date": "2024-06-04",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Sophia",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 261,
+        "payment_method_id": "credit_card_1162230"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV432053": {
+    "reservation_id": "RSV432053",
+    "user_id": "ava_kim_9348",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT455",
+        "date": "2024-06-04",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 331,
+        "payment_method_id": "credit_card_2525206"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV088654": {
+    "reservation_id": "RSV088654",
+    "user_id": "ethan_muller_7924",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-03",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ethan",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 383,
+        "payment_method_id": "credit_card_5661907"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV634101": {
+    "reservation_id": "RSV634101",
+    "user_id": "lucas_muller_3704",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT285",
+        "date": "2024-06-05",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 275,
+        "payment_method_id": "credit_card_3141239"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV079563": {
+    "reservation_id": "RSV079563",
+    "user_id": "emma_anderson_2020",
+    "origin": "ORD",
+    "destination": "LGA",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT345",
+        "date": "2024-06-02",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 244,
+        "payment_method_id": "credit_card_8048838"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV063353": {
+    "reservation_id": "RSV063353",
+    "user_id": "noah_anderson_9565",
+    "origin": "SEA",
+    "destination": "LAX",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT710",
+        "date": "2024-06-05",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 229,
+        "payment_method_id": "credit_card_5374922"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV351396": {
+    "reservation_id": "RSV351396",
+    "user_id": "yara_garcia_7389",
+    "origin": "JFK",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT704",
+        "date": "2024-06-02",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Yara",
+        "last_name": "Garcia",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 300,
+        "payment_method_id": "credit_card_4700025"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV563179": {
+    "reservation_id": "RSV563179",
+    "user_id": "emma_kim_5339",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT455",
+        "date": "2024-06-03",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 450,
+        "payment_method_id": "credit_card_5137722"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV331294": {
+    "reservation_id": "RSV331294",
+    "user_id": "ava_anderson_6378",
+    "origin": "JFK",
+    "destination": "ORD",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT852",
+        "date": "2024-06-05",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 215,
+        "payment_method_id": "credit_card_2164686"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV817880": {
+    "reservation_id": "RSV817880",
+    "user_id": "emma_kim_5339",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT455",
+        "date": "2024-06-03",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 272,
+        "payment_method_id": "credit_card_5137722"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV318781": {
+    "reservation_id": "RSV318781",
+    "user_id": "sophia_ito_7906",
+    "origin": "SEA",
+    "destination": "JFK",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT463",
+        "date": "2024-06-05",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Sophia",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 324,
+        "payment_method_id": "credit_card_2374158"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV967722": {
+    "reservation_id": "RSV967722",
+    "user_id": "ethan_muller_7924",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-02",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ethan",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 340,
+        "payment_method_id": "credit_card_5661907"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV423598": {
+    "reservation_id": "RSV423598",
+    "user_id": "ava_kim_7126",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT557",
+        "date": "2024-06-04",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 409,
+        "payment_method_id": "credit_card_9897858"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV851882": {
+    "reservation_id": "RSV851882",
+    "user_id": "emma_kim_5339",
+    "origin": "LAX",
+    "destination": "ORD",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT271",
+        "date": "2024-06-04",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 490,
+        "payment_method_id": "credit_card_5137722"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV149243": {
+    "reservation_id": "RSV149243",
+    "user_id": "noah_anderson_7252",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT285",
+        "date": "2024-06-05",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 113,
+        "payment_method_id": "credit_card_9877065"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV330230": {
+    "reservation_id": "RSV330230",
+    "user_id": "ethan_garcia_2127",
+    "origin": "LGA",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT946",
+        "date": "2024-06-05",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ethan",
+        "last_name": "Garcia",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 465,
+        "payment_method_id": "credit_card_7199635"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV094874": {
+    "reservation_id": "RSV094874",
+    "user_id": "emma_li_5082",
+    "origin": "SEA",
+    "destination": "JFK",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT463",
+        "date": "2024-06-02",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Li",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 415,
+        "payment_method_id": "credit_card_8658158"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV219647": {
+    "reservation_id": "RSV219647",
+    "user_id": "noah_li_5506",
+    "origin": "SEA",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT141",
+        "date": "2024-06-03",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Li",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 221,
+        "payment_method_id": "credit_card_4744854"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV474195": {
+    "reservation_id": "RSV474195",
+    "user_id": "emma_kim_7912",
+    "origin": "LAX",
+    "destination": "ORD",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT271",
+        "date": "2024-06-02",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 108,
+        "payment_method_id": "credit_card_5673212"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV720351": {
+    "reservation_id": "RSV720351",
+    "user_id": "ava_muller_7291",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT557",
+        "date": "2024-06-02",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 442,
+        "payment_method_id": "credit_card_7705062"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV957508": {
+    "reservation_id": "RSV957508",
+    "user_id": "yara_kim_7065",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-01",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Yara",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 122,
+        "payment_method_id": "credit_card_4514944"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV730261": {
+    "reservation_id": "RSV730261",
+    "user_id": "ava_muller_7291",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-03",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 397,
+        "payment_method_id": "credit_card_7705062"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV336869": {
+    "reservation_id": "RSV336869",
+    "user_id": "lucas_muller_3704",
+    "origin": "SEA",
+    "destination": "JFK",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT463",
+        "date": "2024-06-01",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 345,
+        "payment_method_id": "credit_card_3141239"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV790278": {
+    "reservation_id": "RSV790278",
+    "user_id": "ava_muller_7291",
+    "origin": "SEA",
+    "destination": "JFK",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT463",
+        "date": "2024-06-01",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 261,
+        "payment_method_id": "credit_card_7705062"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV406280": {
+    "reservation_id": "RSV406280",
+    "user_id": "emma_kim_7912",
+    "origin": "LGA",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT946",
+        "date": "2024-06-05",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 435,
+        "payment_method_id": "credit_card_5673212"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV444931": {
+    "reservation_id": "RSV444931",
+    "user_id": "lucas_garcia_8454",
+    "origin": "SEA",
+    "destination": "LAX",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT730",
+        "date": "2024-06-03",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Garcia",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 454,
+        "payment_method_id": "credit_card_8096887"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV870685": {
+    "reservation_id": "RSV870685",
+    "user_id": "ethan_ito_3900",
+    "origin": "ORD",
+    "destination": "LGA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT345",
+        "date": "2024-06-03",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ethan",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 264,
+        "payment_method_id": "credit_card_1415846"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV364630": {
+    "reservation_id": "RSV364630",
+    "user_id": "ava_kim_8573",
+    "origin": "SEA",
+    "destination": "LAX",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT710",
+        "date": "2024-06-03",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 280,
+        "payment_method_id": "credit_card_5528972"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV063869": {
+    "reservation_id": "RSV063869",
+    "user_id": "sophia_kim_4262",
+    "origin": "JFK",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT283",
+        "date": "2024-06-01",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Sophia",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 173,
+        "payment_method_id": "credit_card_1409790"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV126390": {
+    "reservation_id": "RSV126390",
+    "user_id": "yara_anderson_8238",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT285",
+        "date": "2024-06-01",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Yara",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 178,
+        "payment_method_id": "credit_card_4585314"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV401332": {
+    "reservation_id": "RSV401332",
+    "user_id": "emma_muller_4919",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-03",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 158,
+        "payment_method_id": "credit_card_8379837"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV591772": {
+    "reservation_id": "RSV591772",
+    "user_id": "noah_kim_4811",
+    "origin": "SEA",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT558",
+        "date": "2024-06-04",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 413,
+        "payment_method_id": "credit_card_1445199"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV184840": {
+    "reservation_id": "RSV184840",
+    "user_id": "lucas_anderson_1887",
+    "origin": "SFO",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT573",
+        "date": "2024-06-02",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 449,
+        "payment_method_id": "credit_card_2016911"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV522177": {
+    "reservation_id": "RSV522177",
+    "user_id": "mia_li_4872",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-01",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Mia",
+        "last_name": "Li",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 189,
+        "payment_method_id": "credit_card_7818496"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV972435": {
+    "reservation_id": "RSV972435",
+    "user_id": "noah_ito_4044",
+    "origin": "LGA",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT296",
+        "date": "2024-06-01",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 339,
+        "payment_method_id": "credit_card_2140194"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV037444": {
+    "reservation_id": "RSV037444",
+    "user_id": "ava_garcia_1727",
+    "origin": "JFK",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT704",
+        "date": "2024-06-01",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Garcia",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 394,
+        "payment_method_id": "credit_card_1028374"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV463876": {
+    "reservation_id": "RSV463876",
+    "user_id": "ava_muller_2139",
+    "origin": "SEA",
+    "destination": "LAX",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT710",
+        "date": "2024-06-01",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 193,
+        "payment_method_id": "credit_card_4823498"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV901113": {
+    "reservation_id": "RSV901113",
+    "user_id": "sophia_ito_7906",
+    "origin": "JFK",
+    "destination": "ORD",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT852",
+        "date": "2024-06-05",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Sophia",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 463,
+        "payment_method_id": "credit_card_2374158"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV826513": {
+    "reservation_id": "RSV826513",
+    "user_id": "ethan_garcia_9645",
+    "origin": "ORD",
+    "destination": "LGA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT345",
+        "date": "2024-06-03",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ethan",
+        "last_name": "Garcia",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 373,
+        "payment_method_id": "credit_card_4553384"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV916768": {
+    "reservation_id": "RSV916768",
+    "user_id": "yara_kim_7065",
+    "origin": "SEA",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT558",
+        "date": "2024-06-05",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Yara",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 388,
+        "payment_method_id": "credit_card_4514944"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV972256": {
+    "reservation_id": "RSV972256",
+    "user_id": "ethan_muller_7924",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT455",
+        "date": "2024-06-01",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ethan",
+        "last_name": "Muller",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 115,
+        "payment_method_id": "credit_card_5661907"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV632844": {
+    "reservation_id": "RSV632844",
+    "user_id": "ethan_ito_3900",
+    "origin": "SEA",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT525",
+        "date": "2024-06-03",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ethan",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 452,
+        "payment_method_id": "credit_card_1415846"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV426377": {
+    "reservation_id": "RSV426377",
+    "user_id": "yara_silva_5333",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT285",
+        "date": "2024-06-04",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Yara",
+        "last_name": "Silva",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 276,
+        "payment_method_id": "credit_card_8707870"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV534220": {
+    "reservation_id": "RSV534220",
+    "user_id": "sophia_anderson_6180",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-05",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Sophia",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 248,
+        "payment_method_id": "credit_card_1156287"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV998971": {
+    "reservation_id": "RSV998971",
+    "user_id": "noah_anderson_9565",
+    "origin": "JFK",
+    "destination": "ORD",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT852",
+        "date": "2024-06-02",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 181,
+        "payment_method_id": "credit_card_5374922"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV840342": {
+    "reservation_id": "RSV840342",
+    "user_id": "ethan_ito_3900",
+    "origin": "LAX",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT285",
+        "date": "2024-06-04",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ethan",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 398,
+        "payment_method_id": "credit_card_1415846"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV486458": {
+    "reservation_id": "RSV486458",
+    "user_id": "mia_silva_9883",
+    "origin": "LAX",
+    "destination": "ORD",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT271",
+        "date": "2024-06-03",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Mia",
+        "last_name": "Silva",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 320,
+        "payment_method_id": "credit_card_6261415"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV345150": {
+    "reservation_id": "RSV345150",
+    "user_id": "emma_kim_5339",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-04",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 358,
+        "payment_method_id": "credit_card_5137722"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV619373": {
+    "reservation_id": "RSV619373",
+    "user_id": "sophia_silva_9004",
+    "origin": "JFK",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT283",
+        "date": "2024-06-05",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Sophia",
+        "last_name": "Silva",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 287,
+        "payment_method_id": "credit_card_1852264"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV550134": {
+    "reservation_id": "RSV550134",
+    "user_id": "lucas_kim_8564",
+    "origin": "SFO",
+    "destination": "JFK",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT819",
+        "date": "2024-06-05",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 333,
+        "payment_method_id": "credit_card_1843636"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV361972": {
+    "reservation_id": "RSV361972",
+    "user_id": "ava_kim_9348",
+    "origin": "ORD",
+    "destination": "LGA",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT345",
+        "date": "2024-06-02",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ava",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 272,
+        "payment_method_id": "credit_card_2525206"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV728369": {
+    "reservation_id": "RSV728369",
+    "user_id": "noah_anderson_1634",
+    "origin": "SEA",
+    "destination": "SFO",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT525",
+        "date": "2024-06-04",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Anderson",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 398,
+        "payment_method_id": "credit_card_4731818"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV497757": {
+    "reservation_id": "RSV497757",
+    "user_id": "emma_kim_7912",
+    "origin": "SEA",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT141",
+        "date": "2024-06-05",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 398,
+        "payment_method_id": "credit_card_5673212"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV738257": {
+    "reservation_id": "RSV738257",
+    "user_id": "ethan_li_6050",
+    "origin": "ORD",
+    "destination": "LGA",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT345",
+        "date": "2024-06-05",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Ethan",
+        "last_name": "Li",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 197,
+        "payment_method_id": "credit_card_1669324"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV164798": {
+    "reservation_id": "RSV164798",
+    "user_id": "noah_kim_4811",
+    "origin": "SEA",
+    "destination": "LAX",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT710",
+        "date": "2024-06-04",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Noah",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 476,
+        "payment_method_id": "credit_card_1445199"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV236531": {
+    "reservation_id": "RSV236531",
+    "user_id": "yara_garcia_7389",
+    "origin": "SEA",
+    "destination": "JFK",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT463",
+        "date": "2024-06-05",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Yara",
+        "last_name": "Garcia",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 372,
+        "payment_method_id": "credit_card_4700025"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV612529": {
+    "reservation_id": "RSV612529",
+    "user_id": "lucas_garcia_8454",
+    "origin": "JFK",
+    "destination": "SEA",
+    "flight_type": "one way",
+    "cabin": "business",
+    "flights": [
+      {
+        "flight_number": "FLT337",
+        "date": "2024-06-03",
+        "cabin": "business"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Lucas",
+        "last_name": "Garcia",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 252,
+        "payment_method_id": "credit_card_8096887"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV339721": {
+    "reservation_id": "RSV339721",
+    "user_id": "sophia_ito_7906",
+    "origin": "SFO",
+    "destination": "JFK",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT819",
+        "date": "2024-06-04",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Sophia",
+        "last_name": "Ito",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 446,
+        "payment_method_id": "credit_card_2374158"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV982273": {
+    "reservation_id": "RSV982273",
+    "user_id": "sophia_kim_5349",
+    "origin": "LGA",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT946",
+        "date": "2024-06-03",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Sophia",
+        "last_name": "Kim",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 326,
+        "payment_method_id": "credit_card_2818692"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV259616": {
+    "reservation_id": "RSV259616",
+    "user_id": "emma_li_5082",
+    "origin": "SFO",
+    "destination": "PHL",
+    "flight_type": "one way",
+    "cabin": "economy",
+    "flights": [
+      {
+        "flight_number": "FLT573",
+        "date": "2024-06-02",
+        "cabin": "economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Li",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 400,
+        "payment_method_id": "credit_card_8658158"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  },
+  "RSV221346": {
+    "reservation_id": "RSV221346",
+    "user_id": "emma_li_5061",
+    "origin": "LAX",
+    "destination": "ORD",
+    "flight_type": "one way",
+    "cabin": "basic economy",
+    "flights": [
+      {
+        "flight_number": "FLT271",
+        "date": "2024-06-05",
+        "cabin": "basic economy"
+      }
+    ],
+    "passengers": [
+      {
+        "first_name": "Emma",
+        "last_name": "Li",
+        "dob": "1990-01-01"
+      }
+    ],
+    "payment_history": [
+      {
+        "transaction_type": "payment",
+        "amount": 170,
+        "payment_method_id": "credit_card_2074176"
+      }
+    ],
+    "created_at": "2024-06-01T10:00:00",
+    "total_baggages": 0,
+    "nonfree_baggages": 0,
+    "insurance": false
+  }
+}

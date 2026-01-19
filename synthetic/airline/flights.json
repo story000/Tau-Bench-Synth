@@ -1,0 +1,982 @@
+{
+  "FLT141": {
+    "flight_number": "FLT141",
+    "origin": "SEA",
+    "destination": "PHL",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "cancelled"
+      },
+      "2024-06-02": {
+        "status": "cancelled"
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 20,
+          "economy": 5,
+          "business": 8
+        },
+        "prices": {
+          "basic_economy": 66,
+          "economy": 271,
+          "business": 742
+        }
+      },
+      "2024-06-04": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 19,
+          "economy": 7,
+          "business": 15
+        },
+        "prices": {
+          "basic_economy": 139,
+          "economy": 215,
+          "business": 792
+        }
+      },
+      "2024-06-05": {
+        "status": "landed"
+      }
+    }
+  },
+  "FLT271": {
+    "flight_number": "FLT271",
+    "origin": "LAX",
+    "destination": "ORD",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 6,
+          "economy": 10,
+          "business": 4
+        },
+        "prices": {
+          "basic_economy": 124,
+          "economy": 156,
+          "business": 875
+        }
+      },
+      "2024-06-02": {
+        "status": "landed"
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 13,
+          "economy": 7,
+          "business": 3
+        },
+        "prices": {
+          "basic_economy": 125,
+          "economy": 326,
+          "business": 825
+        }
+      },
+      "2024-06-04": {
+        "status": "cancelled"
+      },
+      "2024-06-05": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 10,
+          "economy": 20,
+          "business": 4
+        },
+        "prices": {
+          "basic_economy": 122,
+          "economy": 350,
+          "business": 421
+        }
+      }
+    }
+  },
+  "FLT455": {
+    "flight_number": "FLT455",
+    "origin": "LAX",
+    "destination": "SFO",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "landed"
+      },
+      "2024-06-02": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 17,
+          "economy": 11,
+          "business": 1
+        },
+        "prices": {
+          "basic_economy": 103,
+          "economy": 360,
+          "business": 650
+        }
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 14,
+          "economy": 12,
+          "business": 15
+        },
+        "prices": {
+          "basic_economy": 140,
+          "economy": 189,
+          "business": 622
+        }
+      },
+      "2024-06-04": {
+        "status": "cancelled"
+      },
+      "2024-06-05": {
+        "status": "landed"
+      }
+    }
+  },
+  "FLT730": {
+    "flight_number": "FLT730",
+    "origin": "SEA",
+    "destination": "LAX",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 15,
+          "economy": 14,
+          "business": 19
+        },
+        "prices": {
+          "basic_economy": 84,
+          "economy": 232,
+          "business": 836
+        }
+      },
+      "2024-06-02": {
+        "status": "cancelled"
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 9,
+          "economy": 15,
+          "business": 8
+        },
+        "prices": {
+          "basic_economy": 146,
+          "economy": 268,
+          "business": 691
+        }
+      },
+      "2024-06-04": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 11,
+          "economy": 1,
+          "business": 16
+        },
+        "prices": {
+          "basic_economy": 91,
+          "economy": 196,
+          "business": 649
+        }
+      },
+      "2024-06-05": {
+        "status": "cancelled"
+      }
+    }
+  },
+  "FLT463": {
+    "flight_number": "FLT463",
+    "origin": "SEA",
+    "destination": "JFK",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "landed"
+      },
+      "2024-06-02": {
+        "status": "landed"
+      },
+      "2024-06-03": {
+        "status": "landed"
+      },
+      "2024-06-04": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 17,
+          "economy": 7,
+          "business": 3
+        },
+        "prices": {
+          "basic_economy": 80,
+          "economy": 334,
+          "business": 608
+        }
+      },
+      "2024-06-05": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 18,
+          "economy": 8,
+          "business": 16
+        },
+        "prices": {
+          "basic_economy": 132,
+          "economy": 332,
+          "business": 651
+        }
+      }
+    }
+  },
+  "FLT558": {
+    "flight_number": "FLT558",
+    "origin": "SEA",
+    "destination": "PHL",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 10,
+          "economy": 8,
+          "business": 13
+        },
+        "prices": {
+          "basic_economy": 138,
+          "economy": 212,
+          "business": 556
+        }
+      },
+      "2024-06-02": {
+        "status": "landed"
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 18,
+          "economy": 17,
+          "business": 12
+        },
+        "prices": {
+          "basic_economy": 104,
+          "economy": 340,
+          "business": 681
+        }
+      },
+      "2024-06-04": {
+        "status": "landed"
+      },
+      "2024-06-05": {
+        "status": "landed"
+      }
+    }
+  },
+  "FLT819": {
+    "flight_number": "FLT819",
+    "origin": "SFO",
+    "destination": "JFK",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "landed"
+      },
+      "2024-06-02": {
+        "status": "landed"
+      },
+      "2024-06-03": {
+        "status": "cancelled"
+      },
+      "2024-06-04": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 7,
+          "economy": 11,
+          "business": 4
+        },
+        "prices": {
+          "basic_economy": 145,
+          "economy": 287,
+          "business": 886
+        }
+      },
+      "2024-06-05": {
+        "status": "cancelled"
+      }
+    }
+  },
+  "FLT296": {
+    "flight_number": "FLT296",
+    "origin": "LGA",
+    "destination": "SEA",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 9,
+          "economy": 19,
+          "business": 17
+        },
+        "prices": {
+          "basic_economy": 126,
+          "economy": 222,
+          "business": 451
+        }
+      },
+      "2024-06-02": {
+        "status": "cancelled"
+      },
+      "2024-06-03": {
+        "status": "landed"
+      },
+      "2024-06-04": {
+        "status": "cancelled"
+      },
+      "2024-06-05": {
+        "status": "landed"
+      }
+    }
+  },
+  "FLT283": {
+    "flight_number": "FLT283",
+    "origin": "JFK",
+    "destination": "PHL",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "cancelled"
+      },
+      "2024-06-02": {
+        "status": "landed"
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 2,
+          "economy": 18,
+          "business": 10
+        },
+        "prices": {
+          "basic_economy": 139,
+          "economy": 391,
+          "business": 464
+        }
+      },
+      "2024-06-04": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 4,
+          "economy": 1,
+          "business": 19
+        },
+        "prices": {
+          "basic_economy": 86,
+          "economy": 270,
+          "business": 645
+        }
+      },
+      "2024-06-05": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 11,
+          "economy": 6,
+          "business": 2
+        },
+        "prices": {
+          "basic_economy": 82,
+          "economy": 390,
+          "business": 841
+        }
+      }
+    }
+  },
+  "FLT589": {
+    "flight_number": "FLT589",
+    "origin": "PHL",
+    "destination": "LGA",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 16,
+          "economy": 3,
+          "business": 19
+        },
+        "prices": {
+          "basic_economy": 130,
+          "economy": 325,
+          "business": 427
+        }
+      },
+      "2024-06-02": {
+        "status": "cancelled"
+      },
+      "2024-06-03": {
+        "status": "cancelled"
+      },
+      "2024-06-04": {
+        "status": "landed"
+      },
+      "2024-06-05": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 8,
+          "economy": 4,
+          "business": 18
+        },
+        "prices": {
+          "basic_economy": 147,
+          "economy": 256,
+          "business": 710
+        }
+      }
+    }
+  },
+  "FLT710": {
+    "flight_number": "FLT710",
+    "origin": "SEA",
+    "destination": "LAX",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "cancelled"
+      },
+      "2024-06-02": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 15,
+          "economy": 15,
+          "business": 10
+        },
+        "prices": {
+          "basic_economy": 125,
+          "economy": 259,
+          "business": 556
+        }
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 20,
+          "economy": 4,
+          "business": 7
+        },
+        "prices": {
+          "basic_economy": 130,
+          "economy": 204,
+          "business": 535
+        }
+      },
+      "2024-06-04": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 6,
+          "economy": 8,
+          "business": 6
+        },
+        "prices": {
+          "basic_economy": 120,
+          "economy": 169,
+          "business": 480
+        }
+      },
+      "2024-06-05": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 14,
+          "economy": 15,
+          "business": 20
+        },
+        "prices": {
+          "basic_economy": 110,
+          "economy": 224,
+          "business": 416
+        }
+      }
+    }
+  },
+  "FLT337": {
+    "flight_number": "FLT337",
+    "origin": "JFK",
+    "destination": "SEA",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "landed"
+      },
+      "2024-06-02": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 3,
+          "economy": 8,
+          "business": 9
+        },
+        "prices": {
+          "basic_economy": 150,
+          "economy": 352,
+          "business": 720
+        }
+      },
+      "2024-06-03": {
+        "status": "cancelled"
+      },
+      "2024-06-04": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 4,
+          "economy": 18,
+          "business": 8
+        },
+        "prices": {
+          "basic_economy": 132,
+          "economy": 188,
+          "business": 865
+        }
+      },
+      "2024-06-05": {
+        "status": "landed"
+      }
+    }
+  },
+  "FLT946": {
+    "flight_number": "FLT946",
+    "origin": "LGA",
+    "destination": "PHL",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 6,
+          "economy": 10,
+          "business": 20
+        },
+        "prices": {
+          "basic_economy": 145,
+          "economy": 361,
+          "business": 691
+        }
+      },
+      "2024-06-02": {
+        "status": "landed"
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 4,
+          "economy": 15,
+          "business": 10
+        },
+        "prices": {
+          "basic_economy": 139,
+          "economy": 253,
+          "business": 882
+        }
+      },
+      "2024-06-04": {
+        "status": "landed"
+      },
+      "2024-06-05": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 15,
+          "economy": 3,
+          "business": 20
+        },
+        "prices": {
+          "basic_economy": 55,
+          "economy": 377,
+          "business": 621
+        }
+      }
+    }
+  },
+  "FLT852": {
+    "flight_number": "FLT852",
+    "origin": "JFK",
+    "destination": "ORD",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "landed"
+      },
+      "2024-06-02": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 3,
+          "economy": 8,
+          "business": 19
+        },
+        "prices": {
+          "basic_economy": 125,
+          "economy": 393,
+          "business": 410
+        }
+      },
+      "2024-06-03": {
+        "status": "landed"
+      },
+      "2024-06-04": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 6,
+          "economy": 16,
+          "business": 17
+        },
+        "prices": {
+          "basic_economy": 133,
+          "economy": 263,
+          "business": 869
+        }
+      },
+      "2024-06-05": {
+        "status": "landed"
+      }
+    }
+  },
+  "FLT285": {
+    "flight_number": "FLT285",
+    "origin": "LAX",
+    "destination": "SFO",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 3,
+          "economy": 16,
+          "business": 12
+        },
+        "prices": {
+          "basic_economy": 102,
+          "economy": 235,
+          "business": 564
+        }
+      },
+      "2024-06-02": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 6,
+          "economy": 11,
+          "business": 14
+        },
+        "prices": {
+          "basic_economy": 138,
+          "economy": 276,
+          "business": 547
+        }
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 18,
+          "economy": 2,
+          "business": 15
+        },
+        "prices": {
+          "basic_economy": 61,
+          "economy": 230,
+          "business": 529
+        }
+      },
+      "2024-06-04": {
+        "status": "landed"
+      },
+      "2024-06-05": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 13,
+          "economy": 17,
+          "business": 1
+        },
+        "prices": {
+          "basic_economy": 134,
+          "economy": 372,
+          "business": 677
+        }
+      }
+    }
+  },
+  "FLT573": {
+    "flight_number": "FLT573",
+    "origin": "SFO",
+    "destination": "PHL",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "cancelled"
+      },
+      "2024-06-02": {
+        "status": "landed"
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 15,
+          "economy": 2,
+          "business": 7
+        },
+        "prices": {
+          "basic_economy": 84,
+          "economy": 290,
+          "business": 467
+        }
+      },
+      "2024-06-04": {
+        "status": "landed"
+      },
+      "2024-06-05": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 16,
+          "economy": 4,
+          "business": 1
+        },
+        "prices": {
+          "basic_economy": 130,
+          "economy": 305,
+          "business": 809
+        }
+      }
+    }
+  },
+  "FLT345": {
+    "flight_number": "FLT345",
+    "origin": "ORD",
+    "destination": "LGA",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "landed"
+      },
+      "2024-06-02": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 18,
+          "economy": 14,
+          "business": 3
+        },
+        "prices": {
+          "basic_economy": 78,
+          "economy": 365,
+          "business": 867
+        }
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 15,
+          "economy": 4,
+          "business": 5
+        },
+        "prices": {
+          "basic_economy": 113,
+          "economy": 388,
+          "business": 766
+        }
+      },
+      "2024-06-04": {
+        "status": "landed"
+      },
+      "2024-06-05": {
+        "status": "landed"
+      }
+    }
+  },
+  "FLT525": {
+    "flight_number": "FLT525",
+    "origin": "SEA",
+    "destination": "SFO",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 8,
+          "economy": 15,
+          "business": 18
+        },
+        "prices": {
+          "basic_economy": 68,
+          "economy": 248,
+          "business": 497
+        }
+      },
+      "2024-06-02": {
+        "status": "cancelled"
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 9,
+          "economy": 14,
+          "business": 11
+        },
+        "prices": {
+          "basic_economy": 150,
+          "economy": 279,
+          "business": 536
+        }
+      },
+      "2024-06-04": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 10,
+          "economy": 10,
+          "business": 19
+        },
+        "prices": {
+          "basic_economy": 124,
+          "economy": 318,
+          "business": 650
+        }
+      },
+      "2024-06-05": {
+        "status": "cancelled"
+      }
+    }
+  },
+  "FLT557": {
+    "flight_number": "FLT557",
+    "origin": "LAX",
+    "destination": "SFO",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "landed"
+      },
+      "2024-06-02": {
+        "status": "landed"
+      },
+      "2024-06-03": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 15,
+          "economy": 11,
+          "business": 7
+        },
+        "prices": {
+          "basic_economy": 139,
+          "economy": 211,
+          "business": 692
+        }
+      },
+      "2024-06-04": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 8,
+          "economy": 14,
+          "business": 2
+        },
+        "prices": {
+          "basic_economy": 90,
+          "economy": 340,
+          "business": 642
+        }
+      },
+      "2024-06-05": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 13,
+          "economy": 5,
+          "business": 16
+        },
+        "prices": {
+          "basic_economy": 54,
+          "economy": 182,
+          "business": 657
+        }
+      }
+    }
+  },
+  "FLT704": {
+    "flight_number": "FLT704",
+    "origin": "JFK",
+    "destination": "PHL",
+    "scheduled_departure_time_est": "06:00:00",
+    "scheduled_arrival_time_est": "09:00:00",
+    "dates": {
+      "2024-06-01": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 4,
+          "economy": 17,
+          "business": 15
+        },
+        "prices": {
+          "basic_economy": 51,
+          "economy": 334,
+          "business": 473
+        }
+      },
+      "2024-06-02": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 5,
+          "economy": 3,
+          "business": 16
+        },
+        "prices": {
+          "basic_economy": 150,
+          "economy": 398,
+          "business": 535
+        }
+      },
+      "2024-06-03": {
+        "status": "landed"
+      },
+      "2024-06-04": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 3,
+          "economy": 11,
+          "business": 18
+        },
+        "prices": {
+          "basic_economy": 98,
+          "economy": 394,
+          "business": 562
+        }
+      },
+      "2024-06-05": {
+        "status": "available",
+        "available_seats": {
+          "basic_economy": 18,
+          "economy": 2,
+          "business": 20
+        },
+        "prices": {
+          "basic_economy": 58,
+          "economy": 210,
+          "business": 723
+        }
+      }
+    }
+  }
+}

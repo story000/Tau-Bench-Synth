@@ -1,0 +1,2682 @@
+[
+  {
+    "id": "retail_synth_0",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W5853035",
+        "known_info": "RET_KNOWN_NAMEZIP_Ethan_Kim_92240",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_0_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Ethan",
+            "last_name": "Kim",
+            "zip": "92240"
+          }
+        },
+        {
+          "action_id": "retail_synth_0_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W5853035"
+          }
+        },
+        {
+          "action_id": "retail_synth_0_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W5853035",
+            "item_ids": [
+              "8129391249"
+            ],
+            "payment_method_id": "credit_card_9279821"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_1",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W5557052",
+        "known_info": "RET_KNOWN_NAMEZIP_Ethan_Ito_62743",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_1_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Ethan",
+            "last_name": "Ito",
+            "zip": "62743"
+          }
+        },
+        {
+          "action_id": "retail_synth_1_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W5557052"
+          }
+        },
+        {
+          "action_id": "retail_synth_1_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W5557052",
+            "item_ids": [
+              "7539399243"
+            ],
+            "payment_method_id": "paypal_9508103"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_2",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W6005700",
+        "known_info": "RET_KNOWN_NAMEZIP_Emma_Brown_87397",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_2_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Emma",
+            "last_name": "Brown",
+            "zip": "87397"
+          }
+        },
+        {
+          "action_id": "retail_synth_2_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W6005700"
+          }
+        },
+        {
+          "action_id": "retail_synth_2_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "1133790981"
+          }
+        },
+        {
+          "action_id": "retail_synth_2_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W6005700",
+            "item_ids": [
+              "6389710636"
+            ],
+            "new_item_ids": [
+              "6389710636"
+            ],
+            "payment_method_id": "credit_card_4744854"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_3",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W6504900",
+        "known_info": "RET_KNOWN_NAMEZIP_Lucas_Garcia_99353",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_3_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Lucas",
+            "last_name": "Garcia",
+            "zip": "99353"
+          }
+        },
+        {
+          "action_id": "retail_synth_3_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W6504900"
+          }
+        },
+        {
+          "action_id": "retail_synth_3_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "3291270703"
+          }
+        },
+        {
+          "action_id": "retail_synth_3_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W6504900",
+            "item_ids": [
+              "1605064858"
+            ],
+            "new_item_ids": [
+              "8380312396"
+            ],
+            "payment_method_id": "credit_card_8852574"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_4",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W2638895",
+        "known_info": "RET_KNOWN_NAMEZIP_Isabella_Garcia_85880",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_4_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Isabella",
+            "last_name": "Garcia",
+            "zip": "85880"
+          }
+        },
+        {
+          "action_id": "retail_synth_4_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W2638895"
+          }
+        },
+        {
+          "action_id": "retail_synth_4_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "1749459431"
+          }
+        },
+        {
+          "action_id": "retail_synth_4_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W2638895",
+            "item_ids": [
+              "1225052083"
+            ],
+            "new_item_ids": [
+              "5358791907"
+            ],
+            "payment_method_id": "credit_card_2140194"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_5",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W5122665",
+        "known_info": "RET_KNOWN_NAMEZIP_Mia_Anderson_80468",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_5_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Mia",
+            "last_name": "Anderson",
+            "zip": "80468"
+          }
+        },
+        {
+          "action_id": "retail_synth_5_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W5122665"
+          }
+        },
+        {
+          "action_id": "retail_synth_5_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W5122665",
+            "item_ids": [
+              "8569491238"
+            ],
+            "payment_method_id": "credit_card_1156287"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_6",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W8052503",
+        "known_info": "RET_KNOWN_NAMEZIP_Noah_Kim_38569",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_6_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Noah",
+            "last_name": "Kim",
+            "zip": "38569"
+          }
+        },
+        {
+          "action_id": "retail_synth_6_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W8052503"
+          }
+        },
+        {
+          "action_id": "retail_synth_6_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W8052503",
+            "item_ids": [
+              "8306070814"
+            ],
+            "payment_method_id": "credit_card_3556551"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_7",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W9192588",
+        "known_info": "RET_KNOWN_NAMEZIP_Emma_Li_33416",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_7_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Emma",
+            "last_name": "Li",
+            "zip": "33416"
+          }
+        },
+        {
+          "action_id": "retail_synth_7_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W9192588"
+          }
+        },
+        {
+          "action_id": "retail_synth_7_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "7415801613"
+          }
+        },
+        {
+          "action_id": "retail_synth_7_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W9192588",
+            "item_ids": [
+              "9354542654"
+            ],
+            "new_item_ids": [
+              "8792122716"
+            ],
+            "payment_method_id": "credit_card_8612220"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_8",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W4786141",
+        "known_info": "RET_KNOWN_NAMEZIP_Olivia_Li_45614",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_8_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Olivia",
+            "last_name": "Li",
+            "zip": "45614"
+          }
+        },
+        {
+          "action_id": "retail_synth_8_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W4786141"
+          }
+        },
+        {
+          "action_id": "retail_synth_8_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W4786141",
+            "item_ids": [
+              "4876877928"
+            ],
+            "payment_method_id": "credit_card_5013879"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_9",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W9796605",
+        "known_info": "RET_KNOWN_NAMEZIP_Liam_Brown_56357",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_9_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Liam",
+            "last_name": "Brown",
+            "zip": "56357"
+          }
+        },
+        {
+          "action_id": "retail_synth_9_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W9796605"
+          }
+        },
+        {
+          "action_id": "retail_synth_9_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W9796605",
+            "item_ids": [
+              "2510308881"
+            ],
+            "payment_method_id": "paypal_7003042"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_10",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W3419132",
+        "known_info": "RET_KNOWN_NAMEZIP_Isabella_Johnson_37760",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_10_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Isabella",
+            "last_name": "Johnson",
+            "zip": "37760"
+          }
+        },
+        {
+          "action_id": "retail_synth_10_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W3419132"
+          }
+        },
+        {
+          "action_id": "retail_synth_10_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W3419132",
+            "item_ids": [
+              "1246351029"
+            ],
+            "payment_method_id": "paypal_5446912"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_11",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W6504900",
+        "known_info": "RET_KNOWN_NAMEZIP_Lucas_Garcia_99353",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_11_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Lucas",
+            "last_name": "Garcia",
+            "zip": "99353"
+          }
+        },
+        {
+          "action_id": "retail_synth_11_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W6504900"
+          }
+        },
+        {
+          "action_id": "retail_synth_11_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "3291270703"
+          }
+        },
+        {
+          "action_id": "retail_synth_11_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W6504900",
+            "item_ids": [
+              "1605064858"
+            ],
+            "new_item_ids": [
+              "3744446292"
+            ],
+            "payment_method_id": "credit_card_8852574"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_12",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W5853035",
+        "known_info": "RET_KNOWN_NAMEZIP_Ethan_Kim_92240",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_12_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Ethan",
+            "last_name": "Kim",
+            "zip": "92240"
+          }
+        },
+        {
+          "action_id": "retail_synth_12_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W5853035"
+          }
+        },
+        {
+          "action_id": "retail_synth_12_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W5853035",
+            "item_ids": [
+              "8129391249"
+            ],
+            "payment_method_id": "credit_card_9279821"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_13",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W7378535",
+        "known_info": "RET_KNOWN_NAMEZIP_Noah_Garcia_25906",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_13_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Noah",
+            "last_name": "Garcia",
+            "zip": "25906"
+          }
+        },
+        {
+          "action_id": "retail_synth_13_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W7378535"
+          }
+        },
+        {
+          "action_id": "retail_synth_13_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W7378535",
+            "item_ids": [
+              "6534540349"
+            ],
+            "payment_method_id": "paypal_9689889"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_14",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W2221118",
+        "known_info": "RET_KNOWN_NAMEZIP_Isabella_Ito_13201",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_14_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Isabella",
+            "last_name": "Ito",
+            "zip": "13201"
+          }
+        },
+        {
+          "action_id": "retail_synth_14_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W2221118"
+          }
+        },
+        {
+          "action_id": "retail_synth_14_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "6532043071"
+          }
+        },
+        {
+          "action_id": "retail_synth_14_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W2221118",
+            "item_ids": [
+              "8372755146"
+            ],
+            "new_item_ids": [
+              "8372755146"
+            ],
+            "payment_method_id": "credit_card_4940441"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_15",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W5435261",
+        "known_info": "RET_KNOWN_NAMEZIP_Isabella_Garcia_64377",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_15_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Isabella",
+            "last_name": "Garcia",
+            "zip": "64377"
+          }
+        },
+        {
+          "action_id": "retail_synth_15_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W5435261"
+          }
+        },
+        {
+          "action_id": "retail_synth_15_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W5435261",
+            "item_ids": [
+              "9991312028"
+            ],
+            "payment_method_id": "credit_card_4879923"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_16",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W9796605",
+        "known_info": "RET_KNOWN_NAMEZIP_Liam_Brown_56357",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_16_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Liam",
+            "last_name": "Brown",
+            "zip": "56357"
+          }
+        },
+        {
+          "action_id": "retail_synth_16_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W9796605"
+          }
+        },
+        {
+          "action_id": "retail_synth_16_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W9796605",
+            "item_ids": [
+              "2510308881"
+            ],
+            "payment_method_id": "credit_card_1669324"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_17",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W9745141",
+        "known_info": "RET_KNOWN_NAMEZIP_Lucas_Garcia_99353",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_17_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Lucas",
+            "last_name": "Garcia",
+            "zip": "99353"
+          }
+        },
+        {
+          "action_id": "retail_synth_17_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W9745141"
+          }
+        },
+        {
+          "action_id": "retail_synth_17_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W9745141",
+            "item_ids": [
+              "6915072151"
+            ],
+            "payment_method_id": "paypal_9877065"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_18",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W5853035",
+        "known_info": "RET_KNOWN_NAMEZIP_Ethan_Kim_92240",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_18_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Ethan",
+            "last_name": "Kim",
+            "zip": "92240"
+          }
+        },
+        {
+          "action_id": "retail_synth_18_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W5853035"
+          }
+        },
+        {
+          "action_id": "retail_synth_18_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W5853035",
+            "item_ids": [
+              "8129391249"
+            ],
+            "payment_method_id": "paypal_2525206"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_19",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W1625760",
+        "known_info": "RET_KNOWN_NAMEZIP_Lucas_Kim_57739",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_19_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Lucas",
+            "last_name": "Kim",
+            "zip": "57739"
+          }
+        },
+        {
+          "action_id": "retail_synth_19_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W1625760"
+          }
+        },
+        {
+          "action_id": "retail_synth_19_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W1625760",
+            "item_ids": [
+              "5895322075"
+            ],
+            "payment_method_id": "paypal_1028374"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_20",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W2247057",
+        "known_info": "RET_KNOWN_NAMEZIP_Liam_Ito_89457",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_20_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Liam",
+            "last_name": "Ito",
+            "zip": "89457"
+          }
+        },
+        {
+          "action_id": "retail_synth_20_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W2247057"
+          }
+        },
+        {
+          "action_id": "retail_synth_20_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "4401896171"
+          }
+        },
+        {
+          "action_id": "retail_synth_20_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W2247057",
+            "item_ids": [
+              "9138644862"
+            ],
+            "new_item_ids": [
+              "5407856339"
+            ],
+            "payment_method_id": "credit_card_2818692"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_21",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W8925622",
+        "known_info": "RET_KNOWN_NAMEZIP_Olivia_Brown_79615",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_21_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Olivia",
+            "last_name": "Brown",
+            "zip": "79615"
+          }
+        },
+        {
+          "action_id": "retail_synth_21_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W8925622"
+          }
+        },
+        {
+          "action_id": "retail_synth_21_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W8925622",
+            "item_ids": [
+              "3948284698"
+            ],
+            "payment_method_id": "credit_card_6261415"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_22",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W6007984",
+        "known_info": "RET_KNOWN_NAMEZIP_Ava_Martin_42591",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_22_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Ava",
+            "last_name": "Martin",
+            "zip": "42591"
+          }
+        },
+        {
+          "action_id": "retail_synth_22_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W6007984"
+          }
+        },
+        {
+          "action_id": "retail_synth_22_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W6007984",
+            "item_ids": [
+              "8129391249"
+            ],
+            "payment_method_id": "paypal_2016911"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_23",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W8876742",
+        "known_info": "RET_KNOWN_NAMEZIP_Isabella_Kim_18675",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_23_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Isabella",
+            "last_name": "Kim",
+            "zip": "18675"
+          }
+        },
+        {
+          "action_id": "retail_synth_23_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W8876742"
+          }
+        },
+        {
+          "action_id": "retail_synth_23_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W8876742",
+            "item_ids": [
+              "6804850108"
+            ],
+            "payment_method_id": "paypal_1538552"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_24",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W5435261",
+        "known_info": "RET_KNOWN_NAMEZIP_Isabella_Garcia_64377",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_24_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Isabella",
+            "last_name": "Garcia",
+            "zip": "64377"
+          }
+        },
+        {
+          "action_id": "retail_synth_24_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W5435261"
+          }
+        },
+        {
+          "action_id": "retail_synth_24_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W5435261",
+            "item_ids": [
+              "9991312028"
+            ],
+            "payment_method_id": "paypal_7426265"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_25",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W9832465",
+        "known_info": "RET_KNOWN_NAMEZIP_Noah_Garcia_21226",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_25_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Noah",
+            "last_name": "Garcia",
+            "zip": "21226"
+          }
+        },
+        {
+          "action_id": "retail_synth_25_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W9832465"
+          }
+        },
+        {
+          "action_id": "retail_synth_25_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W9832465",
+            "item_ids": [
+              "2891100776"
+            ],
+            "payment_method_id": "credit_card_5017343"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_26",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W9610869",
+        "known_info": "RET_KNOWN_NAMEZIP_Liam_Brown_56357",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_26_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Liam",
+            "last_name": "Brown",
+            "zip": "56357"
+          }
+        },
+        {
+          "action_id": "retail_synth_26_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W9610869"
+          }
+        },
+        {
+          "action_id": "retail_synth_26_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "1749459431"
+          }
+        },
+        {
+          "action_id": "retail_synth_26_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W9610869",
+            "item_ids": [
+              "9776185998"
+            ],
+            "new_item_ids": [
+              "5358791907"
+            ],
+            "payment_method_id": "credit_card_1669324"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_27",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W1158547",
+        "known_info": "RET_KNOWN_NAMEZIP_Ethan_Davis_48427",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_27_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Ethan",
+            "last_name": "Davis",
+            "zip": "48427"
+          }
+        },
+        {
+          "action_id": "retail_synth_27_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W1158547"
+          }
+        },
+        {
+          "action_id": "retail_synth_27_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W1158547",
+            "item_ids": [
+              "6319057164"
+            ],
+            "payment_method_id": "credit_card_8707870"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_28",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W5122665",
+        "known_info": "RET_KNOWN_NAMEZIP_Mia_Anderson_80468",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_28_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Mia",
+            "last_name": "Anderson",
+            "zip": "80468"
+          }
+        },
+        {
+          "action_id": "retail_synth_28_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W5122665"
+          }
+        },
+        {
+          "action_id": "retail_synth_28_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W5122665",
+            "item_ids": [
+              "8569491238"
+            ],
+            "payment_method_id": "paypal_8688755"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_29",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W6504900",
+        "known_info": "RET_KNOWN_NAMEZIP_Lucas_Garcia_99353",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_29_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Lucas",
+            "last_name": "Garcia",
+            "zip": "99353"
+          }
+        },
+        {
+          "action_id": "retail_synth_29_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W6504900"
+          }
+        },
+        {
+          "action_id": "retail_synth_29_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "3291270703"
+          }
+        },
+        {
+          "action_id": "retail_synth_29_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W6504900",
+            "item_ids": [
+              "1605064858"
+            ],
+            "new_item_ids": [
+              "7080049102"
+            ],
+            "payment_method_id": "credit_card_8852574"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_30",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W1158547",
+        "known_info": "RET_KNOWN_NAMEZIP_Ethan_Davis_48427",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_30_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Ethan",
+            "last_name": "Davis",
+            "zip": "48427"
+          }
+        },
+        {
+          "action_id": "retail_synth_30_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W1158547"
+          }
+        },
+        {
+          "action_id": "retail_synth_30_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W1158547",
+            "item_ids": [
+              "6319057164"
+            ],
+            "payment_method_id": "credit_card_8707870"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_31",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W1158547",
+        "known_info": "RET_KNOWN_NAMEZIP_Ethan_Davis_48427",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_31_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Ethan",
+            "last_name": "Davis",
+            "zip": "48427"
+          }
+        },
+        {
+          "action_id": "retail_synth_31_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W1158547"
+          }
+        },
+        {
+          "action_id": "retail_synth_31_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W1158547",
+            "item_ids": [
+              "6319057164"
+            ],
+            "payment_method_id": "credit_card_8707870"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_32",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W4240708",
+        "known_info": "RET_KNOWN_NAMEZIP_Olivia_Martin_47606",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_32_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Olivia",
+            "last_name": "Martin",
+            "zip": "47606"
+          }
+        },
+        {
+          "action_id": "retail_synth_32_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W4240708"
+          }
+        },
+        {
+          "action_id": "retail_synth_32_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W4240708",
+            "item_ids": [
+              "9354542654"
+            ],
+            "payment_method_id": "paypal_7812810"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_33",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W4655777",
+        "known_info": "RET_KNOWN_NAMEZIP_Olivia_Muller_22704",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_33_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Olivia",
+            "last_name": "Muller",
+            "zip": "22704"
+          }
+        },
+        {
+          "action_id": "retail_synth_33_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W4655777"
+          }
+        },
+        {
+          "action_id": "retail_synth_33_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "2940955281"
+          }
+        },
+        {
+          "action_id": "retail_synth_33_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W4655777",
+            "item_ids": [
+              "8867077130"
+            ],
+            "new_item_ids": [
+              "5113386226"
+            ],
+            "payment_method_id": "credit_card_5076817"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_34",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W8005797",
+        "known_info": "RET_KNOWN_NAMEZIP_Olivia_Muller_22704",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_34_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Olivia",
+            "last_name": "Muller",
+            "zip": "22704"
+          }
+        },
+        {
+          "action_id": "retail_synth_34_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W8005797"
+          }
+        },
+        {
+          "action_id": "retail_synth_34_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W8005797",
+            "item_ids": [
+              "5683143581"
+            ],
+            "payment_method_id": "paypal_8935169"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_35",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W7918793",
+        "known_info": "RET_KNOWN_NAMEZIP_Mia_Martin_39389",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_35_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Mia",
+            "last_name": "Martin",
+            "zip": "39389"
+          }
+        },
+        {
+          "action_id": "retail_synth_35_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W7918793"
+          }
+        },
+        {
+          "action_id": "retail_synth_35_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "8578226896"
+          }
+        },
+        {
+          "action_id": "retail_synth_35_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W7918793",
+            "item_ids": [
+              "6534540349"
+            ],
+            "new_item_ids": [
+              "7539399243"
+            ],
+            "payment_method_id": "credit_card_8890439"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_36",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W2882551",
+        "known_info": "RET_KNOWN_NAMEZIP_Emma_Brown_69429",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_36_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Emma",
+            "last_name": "Brown",
+            "zip": "69429"
+          }
+        },
+        {
+          "action_id": "retail_synth_36_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W2882551"
+          }
+        },
+        {
+          "action_id": "retail_synth_36_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W2882551",
+            "item_ids": [
+              "6339955011"
+            ],
+            "payment_method_id": "paypal_4905582"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_37",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W4786141",
+        "known_info": "RET_KNOWN_NAMEZIP_Olivia_Li_45614",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_37_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Olivia",
+            "last_name": "Li",
+            "zip": "45614"
+          }
+        },
+        {
+          "action_id": "retail_synth_37_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W4786141"
+          }
+        },
+        {
+          "action_id": "retail_synth_37_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W4786141",
+            "item_ids": [
+              "4876877928"
+            ],
+            "payment_method_id": "paypal_5606980"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_38",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W1563316",
+        "known_info": "RET_KNOWN_NAMEZIP_Isabella_Kim_18675",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_38_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Isabella",
+            "last_name": "Kim",
+            "zip": "18675"
+          }
+        },
+        {
+          "action_id": "retail_synth_38_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W1563316"
+          }
+        },
+        {
+          "action_id": "retail_synth_38_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W1563316",
+            "item_ids": [
+              "7242730249"
+            ],
+            "payment_method_id": "credit_card_4842788"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_39",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W4655777",
+        "known_info": "RET_KNOWN_NAMEZIP_Olivia_Muller_22704",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_39_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Olivia",
+            "last_name": "Muller",
+            "zip": "22704"
+          }
+        },
+        {
+          "action_id": "retail_synth_39_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W4655777"
+          }
+        },
+        {
+          "action_id": "retail_synth_39_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "2940955281"
+          }
+        },
+        {
+          "action_id": "retail_synth_39_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W4655777",
+            "item_ids": [
+              "8867077130"
+            ],
+            "new_item_ids": [
+              "8867077130"
+            ],
+            "payment_method_id": "credit_card_5076817"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_40",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W7378535",
+        "known_info": "RET_KNOWN_NAMEZIP_Noah_Garcia_25906",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_40_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Noah",
+            "last_name": "Garcia",
+            "zip": "25906"
+          }
+        },
+        {
+          "action_id": "retail_synth_40_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W7378535"
+          }
+        },
+        {
+          "action_id": "retail_synth_40_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W7378535",
+            "item_ids": [
+              "6534540349"
+            ],
+            "payment_method_id": "paypal_9689889"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_41",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W9204110",
+        "known_info": "RET_KNOWN_NAMEZIP_Isabella_Anderson_85456",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_41_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Isabella",
+            "last_name": "Anderson",
+            "zip": "85456"
+          }
+        },
+        {
+          "action_id": "retail_synth_41_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W9204110"
+          }
+        },
+        {
+          "action_id": "retail_synth_41_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W9204110",
+            "item_ids": [
+              "2297602688"
+            ],
+            "payment_method_id": "credit_card_4470105"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_42",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W1191859",
+        "known_info": "RET_KNOWN_NAMEZIP_Isabella_Brown_17685",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_42_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Isabella",
+            "last_name": "Brown",
+            "zip": "17685"
+          }
+        },
+        {
+          "action_id": "retail_synth_42_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W1191859"
+          }
+        },
+        {
+          "action_id": "retail_synth_42_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W1191859",
+            "item_ids": [
+              "2891100776"
+            ],
+            "payment_method_id": "credit_card_3790237"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_43",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W4786141",
+        "known_info": "RET_KNOWN_NAMEZIP_Olivia_Li_45614",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_43_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Olivia",
+            "last_name": "Li",
+            "zip": "45614"
+          }
+        },
+        {
+          "action_id": "retail_synth_43_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W4786141"
+          }
+        },
+        {
+          "action_id": "retail_synth_43_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W4786141",
+            "item_ids": [
+              "4876877928"
+            ],
+            "payment_method_id": "credit_card_5013879"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_44",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W8980915",
+        "known_info": "RET_KNOWN_NAMEZIP_Emma_Johnson_54942",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_44_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Emma",
+            "last_name": "Johnson",
+            "zip": "54942"
+          }
+        },
+        {
+          "action_id": "retail_synth_44_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W8980915"
+          }
+        },
+        {
+          "action_id": "retail_synth_44_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W8980915",
+            "item_ids": [
+              "5759761714"
+            ],
+            "payment_method_id": "paypal_3607983"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_45",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W6007984",
+        "known_info": "RET_KNOWN_NAMEZIP_Ava_Martin_42591",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_45_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Ava",
+            "last_name": "Martin",
+            "zip": "42591"
+          }
+        },
+        {
+          "action_id": "retail_synth_45_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W6007984"
+          }
+        },
+        {
+          "action_id": "retail_synth_45_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W6007984",
+            "item_ids": [
+              "8129391249"
+            ],
+            "payment_method_id": "credit_card_2651177"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_46",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W9796605",
+        "known_info": "RET_KNOWN_NAMEZIP_Liam_Brown_56357",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_46_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Liam",
+            "last_name": "Brown",
+            "zip": "56357"
+          }
+        },
+        {
+          "action_id": "retail_synth_46_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W9796605"
+          }
+        },
+        {
+          "action_id": "retail_synth_46_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W9796605",
+            "item_ids": [
+              "2510308881"
+            ],
+            "payment_method_id": "credit_card_1669324"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_47",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W4786141",
+        "known_info": "RET_KNOWN_NAMEZIP_Olivia_Li_45614",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_47_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Olivia",
+            "last_name": "Li",
+            "zip": "45614"
+          }
+        },
+        {
+          "action_id": "retail_synth_47_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W4786141"
+          }
+        },
+        {
+          "action_id": "retail_synth_47_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W4786141",
+            "item_ids": [
+              "4876877928"
+            ],
+            "payment_method_id": "paypal_5606980"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_48",
+    "description": {
+      "purpose": "retail synthetic: return delivered items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_RETURN_#W8052503",
+        "known_info": "RET_KNOWN_NAMEZIP_Noah_Kim_38569",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_48_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Noah",
+            "last_name": "Kim",
+            "zip": "38569"
+          }
+        },
+        {
+          "action_id": "retail_synth_48_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W8052503"
+          }
+        },
+        {
+          "action_id": "retail_synth_48_2",
+          "name": "return_delivered_order_items",
+          "arguments": {
+            "order_id": "#W8052503",
+            "item_ids": [
+              "8306070814"
+            ],
+            "payment_method_id": "paypal_5002120"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  },
+  {
+    "id": "retail_synth_49",
+    "description": {
+      "purpose": "retail synthetic: modify pending items"
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "task_instructions": "RET_PLACEHOLDER",
+        "domain": "retail",
+        "reason_for_call": "RET_REASON_MODIFY_#W2615878",
+        "known_info": "RET_KNOWN_NAMEZIP_Isabella_Ito_88504",
+        "unknown_info": "RET_UNKNOWN_EMAIL"
+      }
+    },
+    "initial_state": null,
+    "evaluation_criteria": {
+      "actions": [
+        {
+          "action_id": "retail_synth_49_0",
+          "name": "find_user_id_by_name_zip",
+          "arguments": {
+            "first_name": "Isabella",
+            "last_name": "Ito",
+            "zip": "88504"
+          }
+        },
+        {
+          "action_id": "retail_synth_49_1",
+          "name": "get_order_details",
+          "arguments": {
+            "order_id": "#W2615878"
+          }
+        },
+        {
+          "action_id": "retail_synth_49_2",
+          "name": "get_product_details",
+          "arguments": {
+            "product_id": "1225953184"
+          }
+        },
+        {
+          "action_id": "retail_synth_49_3",
+          "name": "modify_pending_order_items",
+          "arguments": {
+            "order_id": "#W2615878",
+            "item_ids": [
+              "7193532615"
+            ],
+            "new_item_ids": [
+              "9803662851"
+            ],
+            "payment_method_id": "credit_card_7273233"
+          }
+        }
+      ],
+      "communicate_info": [],
+      "nl_assertions": null
+    },
+    "annotations": null
+  }
+]
