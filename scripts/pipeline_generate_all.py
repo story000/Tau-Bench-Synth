@@ -41,13 +41,17 @@ def run(cmd: list[str]) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--domain", choices=["retail", "airline"], required=True)
+    parser.add_argument("--domain", choices=["retail", "airline", "telecom"], required=True)
     parser.add_argument("--out-root", required=True, help="Root dir for DB and tasks outputs")
     parser.add_argument("--num-users", type=int, default=50)
     parser.add_argument("--num-products", type=int, default=30)
     parser.add_argument("--num-orders", type=int, default=100)
     parser.add_argument("--num-flights", type=int, default=20)
     parser.add_argument("--num-reservations", type=int, default=100)
+    parser.add_argument("--num-customers", type=int, default=20)
+    parser.add_argument("--num-lines", type=int, default=40)
+    parser.add_argument("--num-devices", type=int, default=40)
+    parser.add_argument("--num-bills", type=int, default=40)
     parser.add_argument("--num-tasks", type=int, default=50)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--llm-model", default="gpt-5.2")
@@ -73,25 +77,52 @@ def main() -> None:
     ]
     if args.domain == "retail":
         db_cmd.extend(["--num-products", str(args.num_products), "--num-orders", str(args.num_orders)])
-    else:
+    elif args.domain == "airline":
         db_cmd.extend(["--num-flights", str(args.num_flights), "--num-reservations", str(args.num_reservations)])
+    else:
+        db_cmd.extend(
+            [
+                "--num-customers",
+                str(args.num_customers),
+                "--num-lines",
+                str(args.num_lines),
+                "--num-devices",
+                str(args.num_devices),
+                "--num-bills",
+                str(args.num_bills),
+            ]
+        )
     run(db_cmd)
 
     # 2) Generate tasks with optional LLM rewrite
-    tasks_cmd = [
-        sys.executable,
-        os.path.join(os.path.dirname(__file__), "generate_synthetic_tasks_llm.py"),
-        "--domain",
-        args.domain,
-        "--db-path",
-        db_dir,
-        "--out",
-        tasks_path,
-        "--num-tasks",
-        str(args.num_tasks),
-        "--seed",
-        str(args.seed),
-    ]
+    if args.domain == "telecom":
+        tasks_cmd = [
+            sys.executable,
+            os.path.join(os.path.dirname(__file__), "generate_synthetic_tasks_telecom.py"),
+            "--db-path",
+            db_dir,
+            "--out",
+            tasks_path,
+            "--num-tasks",
+            str(args.num_tasks),
+            "--seed",
+            str(args.seed),
+        ]
+    else:
+        tasks_cmd = [
+            sys.executable,
+            os.path.join(os.path.dirname(__file__), "generate_synthetic_tasks_llm.py"),
+            "--domain",
+            args.domain,
+            "--db-path",
+            db_dir,
+            "--out",
+            tasks_path,
+            "--num-tasks",
+            str(args.num_tasks),
+            "--seed",
+            str(args.seed),
+        ]
     if args.no_llm:
         print("ERROR: LLM rewrite is required. Remove --no-llm to proceed.", file=sys.stderr)
         sys.exit(1)

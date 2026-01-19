@@ -2,9 +2,11 @@
 
 ## 核心脚本
 - `scripts/pipeline_generate_all.py`：一键生成新 DB + 合成任务，强制 LLM 改写，失败即报错退出。
-- `scripts/generate_synthetic_db.py`：按 benchmark schema 重建 DB（retail/airline）。
-- `scripts/generate_synthetic_tasks_llm.py`：基于新 DB 生成 tasks.json（兼容 benchmark），支持 LLM 改写文本。
-- `scripts/eval_synthetic.py`：在合成数据上跑 tau-bench agent/user，输出成功率/奖励，支持保存每个 task 的结果与原 task spec。
+- `scripts/generate_synthetic_db.py`：按 benchmark schema 重建 DB（retail/airline/telecom）。
+- `scripts/generate_synthetic_tasks_llm.py`：基于新 DB 生成 tasks.json（retail/airline，兼容 benchmark），支持 LLM 改写文本。
+- `scripts/generate_synthetic_tasks_telecom.py`：生成 telecom 任务（tau2 schema），支持 LLM 改写。
+- `scripts/prepare_tau2_telecom_data.py`：把合成 telecom 数据整理成 tau2 CLI 可直接消费的目录。
+- `scripts/eval_synthetic.py`：在合成数据上跑 tau-bench agent/user（retail/airline），输出成功率/奖励。
 
 ## 环境要求
 - Python 3.13（或 3.10+）。
@@ -16,10 +18,12 @@
 - **DB 重建**：
   - retail：随机生成 users/products/orders（含 delivered/pending 状态、支付方式、地址），字段与原 schema 对齐。
   - airline：随机生成 users/flights/reservations（含航段、舱位、会员等级、行李额度、可改签/可取消规则），字段与原 schema 对齐。
+  - telecom：随机生成 plans/devices/lines/customers/bills + device_state（roaming/airplane/APN/VPN/权限等），字段与 tau2 telecom schema 对齐。
 - **任务生成**：基于新 DB 采样实体，模板化生成骨架任务：
   - retail：退已送达、改 pending（地址/商品）、换货等。
   - airline：行李额度问询、取消/改签/加行李等。
-  - 每条任务写出 evaluation_criteria.actions（工具链）+ communicate_info/nl_assertions，保证评测可比对。
+  - telecom：漫游未开、流量超限补流量、慢速/VPN/网络模式/Data Saver、MMS/APN 重置、账单逾期停机、SIM 锁转人工等，含 env_assertions。
+  - 每条任务写出 evaluation_criteria.actions（工具链）+ communicate_info/nl_assertions/env_assertions，保证评测可比对。
 - **LLM 改写**：默认对 `task_instructions` 做多样化改写（槽位保护）；若 LLM 报错/未配置 key 会直接抛错终止。
 
 ## 一键生成示例
@@ -47,9 +51,39 @@ python scripts/pipeline_generate_all.py \
   --llm-model gpt-5.2
 ```
 
+Telecom：
+```bash
+cd /Users/liusiyuan/Desktop/AIVC/data/tau2
+set -a && source .env && set +a
+python scripts/pipeline_generate_all.py \
+  --domain telecom \
+  --out-root synthetic_telecom_full \
+  --num-customers 20 --num-lines 40 --num-devices 40 --num-bills 40 \
+  --num-tasks 20 --seed 42 \
+  --llm-model gpt-5.2
+```
+
 输出目录结构：
 - DB：`<out-root>/db/` 下的 users.json / products.json / orders.json（retail）或 users.json / flights.json / reservations.json（airline）。
+- Telecom：`<out-root>/db/` 下的 plans.json / devices.json / lines.json / customers.json / bills.json / device_state.json。
 - 任务：`<out-root>/tasks.json`（TaskSpec 兼容 benchmark，动作链遵守 policy，task_instructions 经 LLM 改写且槽位正确）。
+
+最小校验（telecom 结构合法性）：
+```bash
+python scripts/validate_telecom_synthetic.py \
+  --db-dir synthetic_telecom_full/db \
+  --tasks synthetic_telecom_full/tasks.json
+```
+若需评估 telecom：运行 `scripts-tau2/prepare_tau2_telecom_data.py` 生成 tau2 数据目录（含 policy/user_db/split），设置 `TAU2_DATA_DIR`，用 tau2 CLI 评估：
+```bash
+TAU2_DATA_DIR=/Users/liusiyuan/Desktop/AIVC/data/tau2/synthetic_telecom_full/tau2_data \
+/Users/liusiyuan/opt/anaconda3/envs/llms/bin/python -m tau2.cli run \
+  --domain telecom \
+  --agent-llm gpt-5.2 --user-llm gpt-5.2 \
+  --num-trials 1 --num-tasks 2 \
+  --task-set-name telecom \
+  --task-split-name base
+```
 
 ## 参数细节
 - `--seed`：控制随机性，可复现。
